@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "addon_version": [
+    0,
+    2,
+    1
+  ],
+  "blender": "5.2.0 LTS",
+  "python": "3.13.13",
+  "tifffile": "2026.11.26",
+  "tifffile_from_bundled_vendor": true,
+  "atlas_from_repository": true,
+  "atlas_shape": [
+    528,
+    320,
+    456
+  ],
+  "contacts": 64,
+  "brain_scene": "Scene",
+  "portable_atlas_setting": "//../data/allen_mouse_25um_v1.2",
+  "portable_output_setting": "//../output/"
+}

@@ -1,0 +1,83 @@
+{
+  "atlas": "allen_mouse_25um_v1.2",
+  "metadata": {
+    "name": "allen_mouse",
+    "citation": "Wang et al 2020, https://doi.org/10.1016/j.cell.2020.04.007",
+    "atlas_link": "http://www.brain-map.org",
+    "species": "Mus musculus",
+    "symmetric": true,
+    "resolution": [
+      25.0,
+      25.0,
+      25.0
+    ],
+    "orientation": "asr",
+    "version": "1.2",
+    "shape": [
+      528,
+      320,
+      456
+    ],
+    "trasform_to_bg": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "additional_references": []
+  },
+  "files": [
+    {
+      "name": "annotation.tiff",
+      "bytes": 308270826,
+      "sha256": "52775c6086ae6aa7d9df2ad2c9e5ab9ce36effa09f5355c7c45efeada6647e06"
+    },
+    {
+      "name": "reference.tiff",
+      "bytes": 154179306,
+      "sha256": "7dba42462447e49f882f8df60a5ee4de2be7a2f22ae3d18a8186def20ded5e0e"
+    },
+    {
+      "name": "metadata.json",
+      "bytes": 423,
+      "sha256": "119132150055826484fa75a4dc17c476d02251c0db8b4d0b7b28f6b8c4b8ae60"
+    },
+    {
+      "name": "structures.json",
+      "bytes": 138106,
+      "sha256": "7157e6130b354f6bebc21aa79f882274cbbe253ac916d97123805af3b4ff8abd"
+    },
+    {
+      "name": "README.txt",
+      "bytes": 41939,
+      "sha256": "63ec705f1b7f2722163c802733f0aa8b5c79bc711c91f8fa455f152d61113f3d"
+    }
+  ],
+  "archive": "allen_mouse_25um_v1.2.zip",
+  "archive_bytes": 41620914,
+  "archive_sha256": "916d93d0b669bac41e35394f7e7566759b9dae9dc3c41a443cd0d109bee060cd",
+  "source": "BrainGlobe atlas package; Allen Institute CCFv3",
+  "terms": "https://alleninstitute.org/legal/terms-of-use",
+  "citation_policy": "https://alleninstitute.org/legal/citation-policy",
+  "scope": "Runtime volumes and ontology; brain mesh is embedded in project/brain-implant.blend"
+}

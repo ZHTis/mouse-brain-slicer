@@ -1,0 +1,3 @@
+# NumPy is supplied by Blender. Tested bundled NumPy: 2.3.4.
+# Install with --no-deps into this add-on's _vendor directory.
+tifffile==2026.11.26
